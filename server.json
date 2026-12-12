@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.flintiva/entityscout",
+  "title": "EntityScout - Secretary of State Business Search & KYB MCP",
+  "description": "Verify 13.6M+ US/UK companies, officers, UCC liens, OFAC sanctions, new LLCs & SEC Form D filings.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/flintiva/secretary-of-state-business-search",
+  "repository": {
+    "url": "https://github.com/flintiva/entityscout-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://flintiva--secretary-of-state-business-search.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your Apify API token formatted as 'Bearer <APIFY_TOKEN>'. Create a free token at https://console.apify.com/settings/integrations",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
