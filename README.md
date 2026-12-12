@@ -153,6 +153,15 @@ Run EntityScout in batch mode or schedule daily automated exports with flat CSV 
 - **ShopRadar MCP** ([github.com/flintiva/shopradar-mcp](https://github.com/flintiva/shopradar-mcp)): Live-verified Shopify store leads across 3M+ domains with ad pixels, installed apps, AOV, and MX-verified emails.
 - **HireScout MCP** ([github.com/flintiva/hirescout-mcp](https://github.com/flintiva/hirescout-mcp)): Search 2M+ jobs and 30K+ hiring companies across 50K+ employer career portals with verified contact emails and resume matching.
 
+## Related B2B Data & MCP Tools by Flintiva
+
+Combine all four live-verified Flintiva Actors and remote MCP servers for full-funnel prospecting, enrichment, and compliance:
+
+* **[ShopRadar: Shopify Store Leads Scraper](https://apify.com/flintiva/shopify-store-leads-pixels):** Find live-verified Shopify stores across 3M+ domains by installed apps, 32 ad pixels (Meta, TikTok, Google, CTV), AOV, and MX-verified emails. Pair with StackRadar to cover non-Shopify e-commerce and B2B SaaS domains.
+* **[HireScout: Career Site & ATS Jobs API](https://apify.com/flintiva/career-site-jobs-api):** Search 2M+ direct-employer open jobs and 30K+ hiring companies across 50K+ career sites (Workday, Greenhouse, Oracle, iCIMS, Ashby, Lever) with USD salaries, 190+ skills, and verified contacts. Pair with StackRadar to target fast-hiring teams missing your software category.
+* **[EntityScout: Secretary of State Business Search](https://apify.com/flintiva/secretary-of-state-business-search):** Verify 13.6M+ US Secretary of State filings, UK Companies House, GLEIF LEI parent trees, SEC Form D startups, UCC liens, officers, and OFAC sanctions. Pair with ShopRadar or HireScout to verify legal entities and officers before enterprise outreach.
+* **[StackRadar: Website Tech Stack Scraper](https://apify.com/flintiva/website-tech-stack-leads-scraper):** Discover B2B website leads across 1M+ ranked domains by tech stack and missing-tool whitespace, or scan URLs for 3K+ web & DNS SaaS tools, verified emails, phones, and DMARC health. Pair with EntityScout to enrich newly funded companies with live tech-stack signals.
+
 ## Support & License
 
 - Support: `support@flintiva.com`
